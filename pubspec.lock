@@ -263,26 +263,26 @@ packages:
     dependency: "direct dev"
     description:
       name: openapi_generator
-      sha256: "8d2524e469993b6c4c2a89fca3354f7e21acbfa2915e2a40069ae298892062a0"
+      sha256: "86818e4622f2b1cd12f757cc67731bcb296d31d2a582f3a175370759af120f61"
       url: "https://pub.dev"
     source: hosted
-    version: "7.0.0"
+    version: "7.1.2"
   openapi_generator_annotations:
     dependency: "direct main"
     description:
       name: openapi_generator_annotations
-      sha256: c507256e48c9bbeee587a3dbd929472007c85e6199d77b753f9d06864ad635b2
+      sha256: "0cb8d909009e11e5eb9a1a593a67ad708b7d05be16bd75ac93d7ce0842ded674"
       url: "https://pub.dev"
     source: hosted
-    version: "7.0.0"
+    version: "7.1.2"
   openapi_generator_cli:
     dependency: transitive
     description:
       name: openapi_generator_cli
-      sha256: "95b592c52d301292f885494eef24482aff51abae5bce112b403f174be81322ba"
+      sha256: "0c4bf7bb60b0f1efe32021e0ff55f3bf88451044308e5c8ee50251c9f9e86589"
       url: "https://pub.dev"
     source: hosted
-    version: "7.0.0"
+    version: "7.1.2"
   package_config:
     dependency: transitive
     description:
